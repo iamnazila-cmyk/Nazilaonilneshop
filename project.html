@@ -1,0 +1,259 @@
+
+<!doctype html>
+<html lang="fa">
+<head>
+<meta charset="utf-8">
+<title>Nazila Online Shop</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    direction:rtl;
+    background:#000000;
+    font-family:Tahoma, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:40px 0;
+}
+
+.container{
+    width:700px;
+    background:#ffffff;
+    padding:50px;
+    border:1px solid #e8e8e8;
+    box-shadow:0 0 20px rgba(0,0,0,0.05);
+}
+
+h1{
+    text-align:center;
+    font-size:35px;
+    font-weight:normal;
+    letter-spacing:3px;
+    margin-bottom:50px;
+    color:#000;
+}
+
+.section-title{
+    font-size:18px;
+    margin-bottom:20px;
+    color:#111;
+}
+
+hr{
+    border:none;
+    border-top:1px solid #e8e8e8;
+    margin:35px 0;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    color:#222;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="file"],
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:20px;
+    border:1px solid #dcdcdc;
+    background:#fff;
+    font-size:15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:none;
+    border-color:#000;
+}
+
+textarea{
+    resize:none;
+    height:120px;
+}
+
+fieldset{
+    border:1px solid #dcdcdc;
+    padding:20px;
+    margin-top:20px;
+}
+
+legend{
+    padding:0 10px;
+}
+
+.options{
+    margin-bottom:20px;
+}
+
+.options label{
+    display:inline-block;
+    margin-left:20px;
+}
+
+.buttons{
+    text-align:center;
+    margin-top:30px;
+}
+
+.buttons input{
+    padding:12px 25px;
+    border:none;
+    background:#000;
+    color:#fff;
+    cursor:pointer;
+    margin:5px;
+    transition:0.3s;
+}
+
+.buttons input:hover{
+    background:#333;
+}
+
+.image-btn{
+    text-align:center;
+    margin-top:20px;
+}
+
+.image-btn input{
+    width:180px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>NAZILA ONLINE SHOP</h1>
+
+<form action="picture/pic_1.jpg" method="post">
+
+<div class="section-title">
+برای ساخت حساب کاربری فرم را پر کنید.
+</div>
+
+<label>نام کاربری</label>
+<input type="text" required>
+
+<label>رمز عبور</label>
+<input type="password" required>
+
+<hr>
+
+<div class="section-title">
+برای ثبت سفارش مشخصات خود را وارد کنید.
+</div>
+
+<label>نام</label>
+<input type="text" required>
+
+<label>نام خانوادگی</label>
+<input type="text" required>
+
+<label>ایمیل</label>
+<input type="text" required>
+
+<label>شماره تلفن</label>
+<input type="number" required>
+
+<label>شهر شما</label>
+<select>
+    <option>تهران</option>
+    <option>کرج</option>
+    <option>کیش</option>
+    <option>ساری</option>
+    <option>پرند</option>
+</select>
+
+<hr>
+
+<div class="section-title">
+برای ثبت سفارش مشخصات سفارش را وارد کنید.
+</div>
+
+<label>تاریخ ثبت سفارش</label>
+<input type="date">
+
+<label>ساعت ثبت سفارش</label>
+<input type="time">
+
+<label>بازه انتخاب</label>
+<input type="range">
+
+<div class="options">
+
+<p><strong>محصول</strong></p>
+<br>
+
+<label><input type="checkbox" name="product" value="bag"> کیف</label>
+<label><input type="checkbox" name="product" value="shoe"> کفش</label>
+<label><input type="checkbox" name="product" value="perfume"> ادکلن</label>
+<label><input type="checkbox" name="product" value="coat"> کت</label>
+<label><input type="checkbox" name="product" value="skirt"> دامن</label>
+<label><input type="checkbox" name="product" value="wideleg"> شلوار نخی</label>
+<label><input type="checkbox" name="product" value="jean"> شلوار جین</label>
+<label><input type="checkbox" name="product" value="croptop"> کراپ تاپ</label>
+<label><input type="checkbox" name="product" value="blouse"> شومیز</label>
+<label><input type="checkbox" name="product" value="dress"> پیراهن</label>
+<label><input type="checkbox" name="product" value="vest"> وست</label>
+
+</div>
+
+<div class="options">
+
+<p><strong>اندازه محصول</strong></p>
+<br>
+
+<label><input type="radio" name="size" value="small"> کوچک</label>
+<label><input type="radio" name="size" value="medium"> متوسط</label>
+<label><input type="radio" name="size" value="large"> بزرگ</label>
+
+</div>
+
+<label>رنگ محصول</label>
+<input type="color">
+
+<label>عکس فیش واریزی</label>
+<input type="file">
+
+<fieldset>
+<legend>نظر شما درباره محصولات</legend>
+
+<textarea placeholder="نظر خود را بنویسید..."></textarea>
+
+</fieldset>
+
+<div class="buttons">
+<input type="button" value="اجرا">
+<input type="submit" value="ثبت سفارش">
+<input type="reset" value="بازنشانی">
+</div>
+
+<div class="image-btn">
+<input type="image" src="picture/pic_2.jpg" alt="ارسال فرم">
+</div>
+
+</form>
+
+</div>
+
+</body>
+</html>
